@@ -1,0 +1,84 @@
+{
+  "name": "thu4",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giữ nguyên 30 ảnh thật và 100 ảnh synthetic đã lọc. Kết hợp lật ngang và Mosaic để đánh giá tác động của augmentation nâng cao.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "min_car": 1,
+      "min_person": 1
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "mosaic": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 80,
+  "labels": "32c69397b94a",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 35,
+        "tp": 13,
+        "fp": 4,
+        "ap50": 51.3,
+        "recall": 37.1,
+        "precision": 76.5
+      },
+      "car": {
+        "support": 101,
+        "tp": 60,
+        "fp": 14,
+        "ap50": 68.4,
+        "recall": 59.4,
+        "precision": 81.1
+      },
+      "all": {
+        "support": 136,
+        "tp": 73,
+        "fp": 18,
+        "ap50": 59.9,
+        "recall": 53.7,
+        "precision": 80.2
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 2,
+        "ap50": 99.7,
+        "recall": 96.2,
+        "precision": 92.6
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 3,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 94.0
+      }
+    }
+  }
+}

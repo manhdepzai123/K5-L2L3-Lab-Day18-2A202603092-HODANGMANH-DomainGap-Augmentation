@@ -1,0 +1,16 @@
+{
+  "note": "Giữ nguyên cấu hình thu2 gồm 30 ảnh thật và 100 ảnh synthetic đã lọc. Bổ sung lật ngang với xác suất 0.5 để đánh giá khả năng tổng quát hóa.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "min_car": 1,
+    "min_person": 1
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,83 @@
+{
+  "name": "thu3",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giữ nguyên cấu hình thu2 gồm 30 ảnh thật và 100 ảnh synthetic đã lọc. Bổ sung lật ngang với xác suất 0.5 để đánh giá khả năng tổng quát hóa.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "min_car": 1,
+      "min_person": 1
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 79,
+  "labels": "32c69397b94a",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 35,
+        "tp": 13,
+        "fp": 7,
+        "ap50": 47.3,
+        "recall": 37.1,
+        "precision": 65.0
+      },
+      "car": {
+        "support": 101,
+        "tp": 60,
+        "fp": 10,
+        "ap50": 69.3,
+        "recall": 59.4,
+        "precision": 85.7
+      },
+      "all": {
+        "support": 136,
+        "tp": 73,
+        "fp": 17,
+        "ap50": 58.3,
+        "recall": 53.7,
+        "precision": 81.1
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 2,
+        "ap50": 99.7,
+        "recall": 100.0,
+        "precision": 92.9
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 2,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 91.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 4,
+        "ap50": 99.8,
+        "recall": 100.0,
+        "precision": 92.3
+      }
+    }
+  }
+}

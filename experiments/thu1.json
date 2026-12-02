@@ -1,0 +1,14 @@
+{
+  "note": "Trộn 30 ảnh thật với 200 ảnh synthetic có ít nhất 1 car và 1 person. Kiểm tra khả năng cải thiện AP50 trên ảnh thật.",
+  "real": 1,
+  "synth": {
+    "count": 200,
+    "min_car": 1,
+    "min_person": 1
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
